@@ -8,4 +8,6 @@ Ipsum etc
 
 Lorem etc
 
+# Sectoion 2
+
 How do I [links](links in a wiki)
